@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+:root {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* 전체 스크롤바 기본 */
+::-webkit-scrollbar {
+  width: 12px; /* 가로 스크롤은 height */
+}
+
+/* 스크롤바 트랙 (배경) */
+::-webkit-scrollbar-track {
+  background: #1a1a1a; /* 트랙 색상 */
+}
+
+/* 스크롤바 막대 (Thumb) */
+::-webkit-scrollbar-thumb {
+  background-color: #555; /* 스크롤바 색 */
+  border-radius: 6px; /* 둥글게 */
+  border: 3px solid #1a1a1a; /* 트랙과 간격 */
+}
+
+/* hover 시 색상 변경 */
+::-webkit-scrollbar-thumb:hover {
+  background-color: #888;
+}
+
+.icon:hover {
+  fill: "white";
+}
+
+.MuiButtonBase-root.MuiToggleButton-root {
+  color: #f2f2f2ff !important;
+}
+
+.answered {
+  /* padding: 20px; */
+  /* margin-top: 10px; */
+  cursor: pointer;
+}
+.isAnswered {
+  color: rgb(88, 88, 88);
+}
+
+.isAnswered:hover {
+  color: rgb(255, 255, 255);
+}
+.isAnswered-checked {
+  color: rgb(0, 255, 0);
+}
+.isAnswered-checked:hover {
+  color: rgb(219, 255, 126);
+}
+
+.tool-text-scroll {
+  color: red;
+  overflow-y: hidden;
+  height: 60px;
+}
